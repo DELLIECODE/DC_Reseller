@@ -60,3 +60,7 @@ Libre de droits et open-source. N'hésitez pas à proposer des améliorations ou
 
 ## DISCORD
 https://discord.gg/XnkrNnqFtK
+
+
+<img width="934" height="767" alt="Capture d&#39;écran 2026-03-17 134019" src="https://github.com/user-attachments/assets/3d727d3b-3128-4ab7-9418-b5e60a1b29c6" />
+
